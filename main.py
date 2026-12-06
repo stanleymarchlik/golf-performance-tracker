@@ -14,7 +14,7 @@ set_site_information(
 )
 set_website_title("Golf Performance Tracker")
 set_website_framed(False)
-hide_debug_information()
+#hide_debug_information()
 
 @dataclass
 class Shot:
